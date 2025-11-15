@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Guía paso a paso para instalar Ubuntu en tu PC.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cómo instalar Ubuntu paso a paso</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png" alt="Icono de Ubuntu" width="100" height="100">
+    <h1><strong>Cómo instalar Ubuntu paso a paso</strong></h1>
+    <nav aria-label="Navegación principal">
+      <a href="#preparativos">Preparativos</a>
+      <a href="#pasos">Pasos</a>
+      <a href="#despues">Despues</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="introduccion">
+      <h2>Preparativos</h2>
+      <h3>🖥️<strong> Preparativos antes de instalar</strong></h3>
+        <p>Antes de comenzar la instalación de Ubuntu, asegúrate de tener lo siguiente:</p>
+        <ul>
+          <li>Requisitos mínimos: 2 GB RAM, 25 GB de espacio libre en disco, procesador de 2 GHz.</li>
+          <li>Descargar Ubuntu: desde la web oficial <a href="https://ubuntu.com/download">Ubuntu.com</a></li>
+          <li>Crear USB booteable: usa herramientas como Rufus (Windows) o balenaEtcher (Linux/Mac).</li>
+          <li>Respaldo de datos: guarda tus archivos importantes antes de continuar.</li>
+        </ul>
+    </section>
+
+    <section id="pasos">
+      <h2>⚙️ Instalación paso a paso</h2>
+      <ul>
+        <li>1. Insertar el USB y reiniciar el PC.</li>
+        <li>2. Entrar al BIOS/UEFI (normalmente con F2, F12, DEL o ESC) y seleccionar el USB como dispositivo de arranque.</li>
+        <li>3. Menú de Ubuntu: elige Try Ubuntu si quieres probar sin instalar, o Install Ubuntu para comenzar.</li>
+        <li>4. Idioma y teclado: selecciona español (o el que prefieras).</li>
+        <li>5. Conexión a internet: recomendable para descargar actualizaciones durante la instalación.</li>
+        <li>6. Tipo de instalación:<br>Instalar junto a Windows (dual boot). <br>Borrar disco e instalar Ubuntu (instalación limpia). <br>Personalizada (particiones manuales).</li>
+        <li>7. Particiones recomendadas (si eliges manual): <br><strong>raíz:</strong>  20 GB o más. <br><strong>swap:</strong> igual a tu RAM (máx. 4 GB). <br><strong>home:</strong> el resto del espacio, para tus archivos.</li>
+        <li>8. Zona horaria: selecciona tu ciudad o región.</li>
+        <li>9. Usuario y contraseña: crea tu cuenta principal.</li>
+        <li>10. Instalación: espera a que copie archivos y configure el sistema.</li>
+        <li>11. Reiniciar: retira el USB y arranca en tu nuevo Ubuntu.</li>
+      </ul>
+    </section>
+
+     
+    <section id="despues">
+      <h2>🚀 Después de instalar</h2>
+      <ul>
+        <li>Actualiza el sistema: Usando el Comando Bash: <br><strong>sudo apt update && sudo apt upgrade -y</strong></li>
+        <li>Instala controladores adicionales (menú Software & Updates → pestaña Additional Drivers).</li>
+        <li>Personaliza tu escritorio con extensiones o temas.</li>
+      </ul>
+    </section>
+
+      <table>
+        <caption>Ventajas y desventajas</caption>
+        <thead>
+          <tr>
+            <th scope="col">Ventajas</th>
+            <th scope="col">Desventajas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sistema más rápido y optimizado <br>(sin cargas de Windows).</td>
+            <td>Perfecto si ya decidiste migrar <br>completamente a Linux.</td>
+          </tr>
+          <tr>
+            <td>Mayor estabilidad: menos riesgo <br>de conflictos de arranque.</td>
+            <td>Necesitas respaldo completo de tus <br>archivos antes de instalar.</td>
+          </tr>
+          <tr>
+            <td>Todo el espacio del disco queda <br>disponible para Ubuntu.</td>
+            <td>Puede ser un cambio brusco si dependes <br>de software exclusivo de Windows.</td>
+          </tr>
+          <tr>
+            <td>Perfecto si ya decidiste migrar <br>completamente a Linux.</td>
+            <td>Requiere tiempo para adaptarte a <br>alternativas en Linux.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p>Visita el sitio oficial 
+        <a href="https://ubuntu.com/download" target="_blank" rel="noopener">aquí</a>.
+      </p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <label for="nombre">Nombre</label>
+        <input id="nombre" name="nombre" type="text" required>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Cómo instalar Ubuntu paso a paso.</p>
+  </footer>
+</body>
+</html>
